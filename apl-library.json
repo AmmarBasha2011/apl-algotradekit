@@ -1,0 +1,20 @@
+{
+  "name": "algotradekit",
+  "package": "AlgoTradeKit",
+  "version": "1.0.0",
+  "title": "مكتبة algotradekit — مكتبة AlgoTradeKit للغة APL للغة APL",
+  "description": "مكتبة AlgoTradeKit للغة APL. كلمات عربية للغة APL تلف حزمة AlgoTradeKit.",
+  "entry": "algotradekit_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "AlgoTradeKit"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "algotradekit"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-algotradekit"
+}
